@@ -18,7 +18,7 @@ export async function POST(request) {
   }
   const apiKey = process.env.RESEND_API_KEY;
   const from = process.env.CONTACT_FROM_EMAIL;
-  const to = process.env.CONTACT_TO_EMAIL || "ceo@ragasgroups.com";
+  const to = "ceo@ragasgroups.com";
   if (!apiKey || !from) {
     return Response.json({ error: "Email delivery is temporarily unavailable. Please use WhatsApp." }, { status: 503 });
   }
